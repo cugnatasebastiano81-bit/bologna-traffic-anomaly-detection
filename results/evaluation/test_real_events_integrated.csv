@@ -1,0 +1,18 @@
+event_id,event_name,category,expected_direction,n_scorable_hours,detected_tier1,detected_tier2,detected_tier2_dir,n_t1_alerts,n_t2_alerts,n_t2_alerts_dir,n_stations_flagged_t2,max_score,peak_timestamp,peak_station,peak_flow,peak_expected
+EV01,Sequoie Music Park - Gianna Nannini,concert,spike,24,False,False,False,0,0,0,0,1.718,2025-07-03 20:00:00,#18 VIA DI CORTICELLA,280.0,349.8
+EV02,Marco Mengoni Stadio Dall'Ara (Notte 1),concert_stadium,spike,45,True,True,True,4,5,5,3,17.772,2025-07-06 00:00:00,#91 VIALE PALMIRO TOGLIATTI,1839.0,685.7
+EV03,Marco Mengoni Stadio Dall'Ara (Notte 2),concert_stadium,spike,45,True,True,True,5,9,8,4,28.271,2025-07-07 00:00:00,#91 VIALE PALMIRO TOGLIATTI,1886.0,779.2
+EV04,Nubifragio su Bologna e Alice Cooper (Sequoie),weather_and_concert,any,279,False,True,True,0,4,4,3,3.062,2025-07-08 14:00:00,#18 VIA DI CORTICELLA,331.0,505.8
+EV05,Sequoie Music Park - Fabri Fibra,concert,spike,24,False,True,True,0,1,1,1,4.186,2025-07-11 00:00:00,#831 VIA CRISTOFORO COLOMBO,613.0,422.2
+EV06,Sequoie Music Park - Europe,concert,spike,24,False,False,False,0,0,0,0,1.319,2025-07-15 21:00:00,#18 VIA DI CORTICELLA,198.0,179.5
+EV07,Sequoie Music Park - SatchVai Band,concert,spike,24,False,False,False,0,0,0,0,1.988,2025-07-17 20:00:00,#18 VIA DI CORTICELLA,260.0,321.3
+EV08,45o Anniversario Strage 2 Agosto,civic_event,any,48,False,False,False,0,0,0,0,1.145,2025-08-02 09:00:00,#353 VIALE GIOVANNI VICINI,1241.0,1053.2
+EV09,Amichevole Bologna - OFI Creta (Dall'Ara 20:45),football_match,spike,20,False,False,False,0,0,0,0,1.193,2025-08-16 19:00:00,#353 VIALE GIOVANNI VICINI,625.0,683.4
+EV10,Maltempo e Allerta Arancione (attivazione COC),weather_alert,any,648,False,True,True,0,1,1,1,3.422,2025-08-21 18:00:00,#469 VIA S.DONATO,1053.0,506.0
+EV11,Allargamento cantiere Tram Via San Donato,roadworks,any,60,True,True,True,1,2,2,1,4.905,2025-08-26 16:00:00,#308 TANGENZIALE SAN LAZZARO-CASALECCHIO,523.0,249.0
+EV12,Serie A: Bologna - Como (Dall'Ara 21:30),football_match,spike,28,True,True,True,3,5,5,4,5.491,2025-08-30 21:00:00,#353 VIALE GIOVANNI VICINI,1225.0,752.9
+EV13,FARETE 2025 - BolognaFiere,trade_fair,any,148,False,False,False,0,0,0,0,1.371,2025-09-03 18:00:00,#339 VIALE CARLO BERTI PICHAT,1452.0,1280.5
+EV14,BeTrend 2025 - BolognaFiere,trade_fair,any,244,False,False,False,0,0,0,0,1.228,2025-09-14 09:00:00,#339 VIALE CARLO BERTI PICHAT,555.0,443.7
+EV15,Serie A: Bologna - Genoa (Dall'Ara 15:00),football_match,spike,28,False,False,False,0,0,0,0,2.361,2025-09-20 13:00:00,#95 VIALE M. KARAMCHAND GANDHI,1747.0,1475.2
+EV16,Sciopero generale Blocchiamo tutto + apertura Cersaie,strike_blockade,any,228,True,True,True,5,30,30,12,9.222,2025-09-22 13:00:00,#332 VIA STALINGRADO,270.0,1019.0
+EV17,Cersaie 2025 - BolognaFiere (giorni 2-5),trade_fair,any,339,False,False,False,0,0,0,0,2.315,2025-09-24 22:00:00,#339 VIALE CARLO BERTI PICHAT,671.0,544.7

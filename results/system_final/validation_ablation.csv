@@ -1,0 +1,7 @@
+configuration,val_pr_auc,val_f05_tier1,val_precision_tier1,val_f1_tier2,val_recall_tier2,val_t1_partial_drop,val_t1_collective_plateau,val_ev_t2_collective,val_ev_t2_swap,val_night_share_t1,val_max_station_share,val_holiday_ratio,val_sensor_leak
+B1: Seasonal MAD,0.1051,0.1566,0.1593,0.1805,0.5051,0.2857,0.125,0.4375,0.75,0.6923,0.2967,2.255,0
+B3: LightGBM,0.1205,0.189,0.1923,0.213,0.596,0.5429,0.0625,0.8125,0.9167,0.6044,0.2198,1.999,0
+"Step1: Anti-echo only (dh=0, c=0)",0.1489,0.2052,0.2088,0.2419,0.6768,0.5429,0.0875,0.75,1.0,0.5824,0.2473,1.447,0
+"Step2: + Effect-size (dh=100, c=0)",0.1897,0.2592,0.2637,0.2653,0.7424,0.6571,0.125,1.0,1.0,0.4231,0.1538,2.199,0
+"Step3: + Collective (geom, dh=100, c=0.50)",0.1912,0.2592,0.2637,0.2527,0.7071,0.6286,0.1375,0.75,1.0,0.4231,0.1484,2.18,0
+"Step3 (Selected): + Collective (blend, dh=100, c=0.50)",0.1937,0.2592,0.2637,0.2581,0.7222,0.6571,0.125,0.75,1.0,0.4231,0.1538,2.199,0

@@ -1,0 +1,38 @@
+{
+  "config": {
+    "fusion_mode": "anchored_blend",
+    "lgb_weight": 0.65,
+    "echo_cap_mult": 2.0,
+    "echo_cap_offset": 1.5,
+    "discordant_damping": 0.1,
+    "delta_half": 100.0,
+    "collective_window": 4,
+    "collective_min_periods": 3,
+    "collective_sign_consistency": 0.75,
+    "collective_min_current_z": 1.0,
+    "collective_clip_z": 8.0,
+    "collective_seas_weight": 0.65,
+    "collective_weight_in_tier2": 0.5,
+    "network_station_z": 2.5,
+    "network_min_stations": 3,
+    "tier1_daily_budget": 1.8,
+    "tier2_daily_budget": 9.0,
+    "collective_daily_budget": 2.5,
+    "escalation_ratio": 0.7,
+    "random_state": 42,
+    "tau_tier1": 4.6632,
+    "tau_tier1_escalation": 3.2642,
+    "tau_tier2": 2.4082,
+    "tau_collective": 5.2754
+  },
+  "calibrated_thresholds_on_val": {
+    "tau_tier1": 4.6632,
+    "tau_tier1_escalation": 3.2642,
+    "tau_collective": 5.2754,
+    "tau_tier2": 2.4082
+  },
+  "val_tier1_alerts_total": 195,
+  "val_tier1_alerts_per_day": 2.143,
+  "val_tier2_events_total": 430,
+  "val_sensor_health_incidents": 183
+}

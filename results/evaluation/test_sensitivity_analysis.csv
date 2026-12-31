@@ -1,0 +1,10 @@
+perturbation,n_tier1_alerts,n_tier2_alerts,jaccard_tier1,jaccard_tier2
+tau_-20%,81,1008,0.6667,0.5427
+tau_-10%,70,741,0.7714,0.7382
+tau_+10%,46,426,0.8519,0.7788
+tau_+20%,42,325,0.7778,0.5941
+delta_half_80,63,670,0.8571,0.8164
+delta_half_120,48,459,0.8889,0.8391
+collective_W3,54,414,1.0,0.7347
+collective_W5,54,690,1.0,0.7571
+fusion_geometric,55,550,0.9123,0.9695
