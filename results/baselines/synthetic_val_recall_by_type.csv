@@ -1,0 +1,6 @@
+model,t1_moderate_spike,t1_partial_drop,t1_collective_plateau,t1_contextual_swap,t2_moderate_spike,t2_partial_drop,t2_collective_plateau,t2_contextual_swap,ev_t2_moderate_spike,ev_t2_partial_drop,ev_t2_collective_plateau,ev_t2_contextual_swap
+baseline1_seasonal_mad,0.1143,0.2857,0.125,0.1042,0.4571,0.8286,0.4,0.4792,0.4571,0.8286,0.4375,0.75
+baseline2_isolation_forest,0.0,0.0571,0.0,0.0625,0.0857,0.3429,0.0625,0.1667,0.0857,0.3429,0.1875,0.5
+baseline2_lof,0.0857,0.0571,0.025,0.0625,0.1714,0.2857,0.0875,0.1667,0.1714,0.2857,0.1875,0.4167
+baseline3_lightgbm,0.1714,0.5429,0.0625,0.1042,0.6857,0.9714,0.5,0.4167,0.6857,0.9714,0.8125,0.9167
+baseline3_hist_gbm,0.1714,0.4857,0.0625,0.1042,0.7429,0.9714,0.4,0.3542,0.7429,0.9714,0.75,0.9167

@@ -1,0 +1,6 @@
+model,mae_val,rmse_val,wape_pct_val,r2_val,syn_pr_auc,syn_roc_auc,syn_f05_tier1,syn_precision_tier1,syn_f1_tier2,syn_recall_tier2,collective_delay_h,max_station_share_top_k,night_share_top_k,holiday_vs_weekday_ratio,sensor_health_leaked
+baseline1_seasonal_mad,87.2297,138.7795,13.1465,0.9296,0.1051,0.9337,0.1566,0.1593,0.1805,0.5051,0.14,0.2967,0.6923,2.255,0
+baseline2_isolation_forest,,,,,0.0243,0.8222,0.027,0.0275,0.0505,0.1414,2.0,0.1648,0.1319,29.079,0
+baseline2_lof,,,,,0.0196,0.7162,0.054,0.0549,0.056,0.1566,1.33,0.1538,0.2692,3.814,0
+baseline3_lightgbm,49.7583,82.8567,7.4992,0.9749,0.1205,0.9334,0.189,0.1923,0.213,0.596,0.0,0.2198,0.6044,1.999,0
+baseline3_hist_gbm,50.4394,84.2317,7.6018,0.9741,0.1075,0.9306,0.1782,0.1813,0.1968,0.5505,0.0,0.2363,0.6209,1.804,0
