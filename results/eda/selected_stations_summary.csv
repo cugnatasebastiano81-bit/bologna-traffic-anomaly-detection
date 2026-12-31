@@ -1,0 +1,21 @@
+stratum,sub_zone,selection_role,id_uni,nome_via,direzione,train_days,train_valid_pct,train_degraded_pct,train_fault_pct,train_mean_daily_flow
+centro_ztl,centro_ztl,core,276,VIA IRNERIO,O,456,98.78,0.25,0.33,9756.0
+centro_ztl,centro_ztl,core,658,VIA S.STEFANO,NO,456,97.3,0.29,2.3,7887.1
+centro_ztl,centro_ztl,core,535,VIA NOSADELLA,SO,456,97.31,0.18,2.4,6877.3
+centro_ztl,centro_ztl,core,255,VIA S.MAMOLO,S,456,97.47,0.18,2.26,6529.6
+eventi,stadio_dallara,core,95,VIALE M. KARAMCHAND GANDHI,E,456,99.08,0.17,0.11,20921.4
+eventi,stadio_dallara,core,359,VIA TOLMINO,E,456,94.5,0.47,2.47,16305.0
+eventi,bolognafiere,core,332,VIA STALINGRADO,N,456,96.54,0.21,2.38,16218.9
+eventi,bolognafiere,core,479,VIA DEL LAVORO,SE,456,96.89,0.22,2.8,8790.5
+radiali,radiale,core,13,VIA AUGUSTO MURRI,SE,456,97.31,0.16,2.43,24067.8
+radiali,radiale,core,314,VIA FRANCESCO ZANARDI,NE,456,97.46,0.1,2.35,16220.6
+radiali,radiale,core,18,VIA DI CORTICELLA,S,456,95.09,4.54,0.2,12599.8
+radiali,radiale,sensor_health_stress,469,VIA S.DONATO,SO,456,82.76,10.64,5.96,14459.0
+tangenziale,asse_scorrimento,core,831,VIA CRISTOFORO COLOMBO,N,456,99.63,0.17,0.1,19428.4
+tangenziale,asse_scorrimento,core,885,VIA MARCO POLO,N,456,96.77,0.23,2.47,18397.7
+tangenziale,tangenziale_diretta,core,308,TANGENZIALE SAN LAZZARO-CASALECCHIO,NO,456,99.38,0.17,0.18,4588.0
+tangenziale,asse_scorrimento,sensor_health_stress,91,VIALE PALMIRO TOGLIATTI,NO,456,84.46,5.22,10.19,21100.6
+viali,circonvallazione,core,353,VIALE GIOVANNI VICINI,N,456,97.43,0.15,2.31,25236.7
+viali,circonvallazione,core,366,PIAZZA DI PORTA S.MAMOLO,NO,456,97.4,0.26,2.26,21162.9
+viali,circonvallazione,core,368,VIALE ENRICO PANZACCHI,E,456,96.88,0.73,2.3,20518.0
+viali,circonvallazione,sensor_health_stress,339,VIALE CARLO BERTI PICHAT,E,456,83.74,13.49,2.69,13789.2
