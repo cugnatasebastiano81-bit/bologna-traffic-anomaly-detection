@@ -1,0 +1,13 @@
+{
+  "start_date": "2024-01-01",
+  "end_date": "2025-09-30",
+  "timezone": "Europe/Rome",
+  "weather_timezone_mode": "GMT_to_local_DST",
+  "files": {
+    "flows_2024_2024-01-01_2024-12-31.parquet": "5d27855a720890da454e4a40b9b07d7b5a2220ee5c3f3d915c12df4f4eb56b13",
+    "accuracy_2024_2024-01-01_2024-12-31.parquet": "01bb1320113271408a3cb9e0b574a4289f892c948c196e6f3b2057ae3a266342",
+    "flows_2025_2025-01-01_2025-09-30.parquet": "00d95cd6f7bce677609d5f957439d5853ee9a76740cb00e9929764c27f865090",
+    "accuracy_2025_2025-01-01_2025-09-30.parquet": "e3288521ddfe8670c77a6f73084c98731913b7dec6f8812b72f9b1f56e40ac44",
+    "weather_bologna_2024-01-01_2025-09-30.parquet": "e003da79d85a419604d20400ef1e092a8d8514033243f688c66996773c6f3416"
+  }
+}

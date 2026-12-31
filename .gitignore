@@ -1,0 +1,27 @@
+# Ambienti virtuali e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Dati locali (scaricati una volta sola via src/data_loading.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Output parquet intermedi riproducibili via CLI (manteniamo in git solo CSV, JSON e grafici)
+results/**/*.parquet
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# File di sistema e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

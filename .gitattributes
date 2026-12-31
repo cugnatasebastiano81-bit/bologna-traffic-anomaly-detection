@@ -1,0 +1,5 @@
+# Enforce binary handling for generated documents, plots, and data caches
+*.pdf binary
+*.docx binary
+*.png binary
+*.parquet binary
